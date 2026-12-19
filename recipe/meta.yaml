@@ -3,7 +3,7 @@
 
 package:
   name: r-lfda
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 636380e538f8fa41041fd4312bc6c3edf29b1ecd87bb0b3f171a32d26502646a
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
